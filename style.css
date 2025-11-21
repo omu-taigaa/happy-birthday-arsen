@@ -1,0 +1,96 @@
+body {
+margin: 0;
+padding: 0;
+font-family: "Poppins", sans-serif;
+background: #0a1a33;
+color: white;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+text-align: center;
+}
+
+.container {
+max-width: 400px;
+}
+
+.title {
+font-size: 28px;
+margin-bottom: 20px;
+}
+
+#question-box {
+background: rgba(255, 255, 255, 0.05);
+padding: 20px;
+border-radius: 10px;
+backdrop-filter: blur(4px);
+}
+
+#question-text {
+font-size: 20px;
+margin-bottom: 15px;
+}
+
+.hidden {
+display: none;
+}
+
+input[type="text"] {
+width: 80%;
+padding: 10px;
+border-radius: 8px;
+border: none;
+font-size: 16px;
+margin-bottom: 10px;
+background: #112246;
+color: white;
+}
+
+.choice-btn, .submit-btn {
+padding: 10px 20px;
+background: #214a9a;
+border: none;
+border-radius: 8px;
+color: white;
+font-size: 16px;
+margin: 5px;
+cursor: pointer;
+transition: 0.2s;
+}
+
+.choice-btn:hover, .submit-btn:hover {
+background: #2a5ccf;
+}
+
+#letters {
+margin-top: 25px;
+font-size: 32px;
+letter-spacing: 12px;
+}
+
+.letter {
+padding: 4px;
+}
+
+#final-message {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: #0a1a33;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+
+#final-message h1 {
+font-size: 40px;
+}
+
+#custom-message {
+font-size: 24px;
+margin-top: 10px;
+}

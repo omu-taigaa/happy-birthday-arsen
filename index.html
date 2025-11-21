@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Unlock</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+<h1 class="title">Unlock Your Birthday Surprise</h1>
+
+<div id="question-box">
+<p id="question-text"></p>
+
+<!-- Text input for normal answers -->
+<input type="text" id="answer-input" class="hidden">
+
+<!-- Yes/No buttons -->
+<div id="button-options" class="hidden">
+<button class="choice-btn" id="yes-btn">Yes</button>
+<button class="choice-btn" id="no-btn">No</button>
+</div>
+
+<!-- Date dropdowns -->
+<div id="date-inputs" class="hidden">
+<select id="day"></select>
+<select id="month"></select>
+<select id="year"></select>
+<button id="submit-date" class="submit-btn">Submit</button>
+</div>
+
+<!-- Submit button for text input -->
+<button id="submit-btn" class="submit-btn hidden">Submit</button>
+</div>
+
+<div id="letters">
+<span id="L1" class="letter">_</span>
+<span id="L2" class="letter">_</span>
+<span id="L3" class="letter">_</span>
+<span id="L4" class="letter">_</span>
+<span id="L5" class="letter">_</span>
+<span id="L6" class="letter">_</span>
+</div>
+</div>
+
+<!-- Final message -->
+<div id="final-message" class="hidden">
+<h1>🎉 HAPPY BIRTHDAY! 🎉</h1>
+<p id="custom-message">Your message will go here.</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
